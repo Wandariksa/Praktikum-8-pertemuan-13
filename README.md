@@ -2,10 +2,11 @@
 
 # Latihan 1
 
-  try:
-      num1 = float(input("Masukkan angka pertama: "))
-      operator = input("Masukkan operator (+, -, *, /): ")
-      num2 = float(input("Masukkan angka kedua: "))
+
+    try:
+        num1 = float(input("Masukkan angka pertama: "))
+        operator = input("Masukkan operator (+, -, *, /): ")
+        num2 = float(input("Masukkan angka kedua: "))
     
       if operator == '+':
           result = num1 + num2
